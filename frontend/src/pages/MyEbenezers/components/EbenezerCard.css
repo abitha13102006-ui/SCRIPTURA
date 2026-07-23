@@ -1,0 +1,279 @@
+/* ===========================
+   MEMORIAL CARD
+=========================== */
+
+.ebenezer-card{
+
+    background:#FFFFFF;
+
+    border-radius:28px;
+
+    padding:34px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    box-shadow:
+    0 12px 35px rgba(0,0,0,.06);
+
+    transition:all .35s ease;
+
+    border:1px solid #EEF2F7;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.ebenezer-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 24px 50px rgba(0,0,0,.12);
+
+}
+
+/* Gold line on top */
+
+.ebenezer-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        #FFD166,
+        #FFE7A0
+    );
+
+}
+
+/* ===========================
+   STONE ICON
+=========================== */
+
+.stone-icon{
+
+    font-size:46px;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.ebenezer-card:hover .stone-icon{
+
+    transform:scale(1.15);
+
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.ebenezer-card h2{
+
+    text-align:center;
+
+    color:#1E3A5F;
+
+    font-size:26px;
+
+    line-height:1.5;
+
+    margin:0;
+
+}
+
+/* ===========================
+   DIVIDER
+=========================== */
+
+.card-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:#EDF1F6;
+
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badges{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+}
+
+.verse-reference{
+
+    background:#EDF5FF;
+
+    color:#2F5E93;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    font-size:14px;
+
+}
+
+.season-badge{
+
+    background:#EAF8F0;
+
+    color:#4E8C6A;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   DATE
+=========================== */
+
+.created-date{
+
+    text-align:center;
+
+    color:#8A96A3;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   WHY TITLE
+=========================== */
+
+.reason-heading{
+
+    color:#1E3A5F;
+
+    font-weight:700;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   PREVIEW
+=========================== */
+
+.reason-preview{
+
+    color:#4D5A66;
+
+    line-height:1.9;
+
+    font-size:16px;
+
+}
+
+/* ===========================
+   JOURNEY
+=========================== */
+
+.journey{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.waiting{
+
+    background:#EDF3FA;
+
+    color:#5B7085;
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+}
+
+.answered{
+
+    background:#FFF5D9;
+
+    color:#9B7300;
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.remember-button{
+
+    margin-top:8px;
+
+    border:none;
+
+    background:#6BAF92;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.remember-button:hover{
+
+    background:#5A9B80;
+
+    transform:scale(1.02);
+
+}

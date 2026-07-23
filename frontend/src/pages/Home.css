@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  background: #f7f8fc;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 25px auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ==========================
+   Search Box
+========================== */
+
+.search-box {
+  display: flex;
+  gap: 12px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 15px 18px;
+  font-size: 18px;
+  border: 1px solid #d6dbe5;
+  border-radius: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 4px rgba(30, 58, 138, 0.08);
+}
+
+.search-box button {
+  padding: 15px 30px;
+  font-size: 17px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  background: #1e3a8a;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #163172;
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   Search Result Card
+========================== */
+
+.search-result {
+  margin: 35px 0;
+  padding: 45px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.search-result h3 {
+  color: #888;
+  font-size: 15px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+.search-result h2 {
+  color: #1e3a8a;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.result-verse {
+  font-size: 31px;
+  line-height: 1.9;
+  color: #222;
+  max-width: 900px;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+.search-result small {
+  display: block;
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* ==========================
+   Read & Present Buttons
+========================== */
+
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.result-buttons button {
+  min-width: 220px;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Read Button */
+
+.result-buttons button:first-child {
+  background: #eef5ff;
+  color: #1e3a8a;
+}
+
+.result-buttons button:first-child:hover {
+  background: #dce9ff;
+  transform: translateY(-3px);
+}
+
+/* Present Button */
+
+.result-buttons button:last-child {
+  background: #1e3a8a;
+  color: white;
+}
+
+.result-buttons button:last-child:hover {
+  background: #163172;
+  transform: translateY(-3px);
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 768px) {
+
+  .search-result {
+    padding: 30px 20px;
+  }
+
+  .search-result h2 {
+    font-size: 28px;
+  }
+
+  .result-verse {
+    font-size: 24px;
+  }
+
+  .result-buttons {
+    flex-direction: column;
+  }
+
+  .result-buttons button {
+    width: 100%;
+  }
+}

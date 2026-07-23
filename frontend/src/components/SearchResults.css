@@ -1,0 +1,30 @@
+.search-results{
+    margin-top:30px;
+}
+
+.search-card{
+    background:white;
+    padding:18px;
+    margin-bottom:18px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.25s;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.search-card:hover{
+    transform:translateY(-2px);
+}
+
+.search-card h3{
+    color:#1E3A5F;
+    margin-bottom:10px;
+}
+
+.search-card p{
+    line-height:1.7;
+}
+
+.search-card small{
+    color:gray;
+}

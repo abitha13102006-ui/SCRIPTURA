@@ -1,0 +1,48 @@
+:root{
+
+/* Backgrounds */
+
+--bg:#F6F8FC;
+--surface:#FFFFFF;
+--surface2:#F9FAFB;
+
+/* Primary */
+
+--primary:#1E3A5F;
+--primary-light:#2C5282;
+
+/* Accent */
+
+--accent:#6BAF92;
+--accent-hover:#5BA285;
+
+/* Gold */
+
+--gold:#FFD166;
+
+/* Text */
+
+--text:#1F2937;
+--text-light:#6B7280;
+
+/* Borders */
+
+--border:#E5E7EB;
+
+/* Shadows */
+
+--shadow-sm:0 2px 8px rgba(0,0,0,.06);
+
+--shadow-md:0 8px 24px rgba(0,0,0,.08);
+
+--shadow-lg:0 20px 40px rgba(0,0,0,.12);
+
+/* Radius */
+
+--radius:18px;
+
+/* Transition */
+
+--transition:.25s ease;
+
+}

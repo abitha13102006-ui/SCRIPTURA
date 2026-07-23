@@ -1,0 +1,63 @@
+.ebenezer-details{
+
+    max-width:900px;
+
+    margin:50px auto;
+
+    padding:40px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+.ebenezer-details h1{
+
+    color:#1E3A5F;
+
+    margin-bottom:10px;
+
+}
+
+.ebenezer-details h2{
+
+    margin-top:30px;
+
+    color:#355C7D;
+
+}
+
+.ebenezer-details h3{
+
+    color:#6BAF92;
+
+}
+
+.ebenezer-details p{
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+hr{
+
+    margin:30px 0;
+
+}
+.ebenezers-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(330px,1fr));
+
+    gap:30px;
+
+    margin-top:40px;
+
+}

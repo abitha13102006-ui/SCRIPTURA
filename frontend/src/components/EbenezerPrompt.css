@@ -1,0 +1,68 @@
+.ebenezer-prompt{
+
+    position:fixed;
+
+    bottom:25px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:420px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    z-index:999;
+}
+
+.ebenezer-prompt h3{
+    margin:0;
+    color:#1E3A5F;
+}
+
+.ebenezer-prompt p{
+    margin:15px 0;
+}
+
+.prompt-buttons{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:10px;
+}
+
+.create-btn{
+
+    background:#1E3A5F;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+.later-btn{
+
+    background:#ddd;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}

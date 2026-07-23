@@ -1,0 +1,57 @@
+.hero-section{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.hero-icon{
+
+    font-size:60px;
+
+    margin-bottom:15px;
+
+}
+
+.hero-section h1{
+
+    font-size:40px;
+
+    color:#1E3A5F;
+
+    margin-bottom:20px;
+
+}
+
+.hero-verse{
+
+    font-size:22px;
+
+    font-style:italic;
+
+    color:#2D3748;
+
+}
+
+.hero-reference{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#6BAF92;
+
+    font-weight:600;
+
+}
+
+.hero-description{
+
+    margin-top:25px;
+
+    color:#777;
+
+    font-size:18px;
+
+}

@@ -1,0 +1,57 @@
+.favorites-page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px;
+}
+
+.fav-title {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.fav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fav-item {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.fav-ref {
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.fav-text {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.empty {
+  text-align: center;
+  color: gray;
+  margin-top: 50px;
+}
+.delete-btn{
+  margin-top:15px;
+  padding:8px 16px;
+  border:none;
+  border-radius:8px;
+  background:#d9534f;
+  color:white;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.delete-btn:hover{
+  background:#c9302c;
+}

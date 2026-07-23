@@ -1,0 +1,255 @@
+.ebenezer-details{
+
+    max-width:900px;
+
+    margin:50px auto;
+
+    padding:40px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+.ebenezer-details h1{
+
+    color:#1E3A5F;
+
+    margin-bottom:10px;
+
+}
+
+.ebenezer-details h2{
+
+    margin-top:30px;
+
+    color:#355C7D;
+
+}
+
+.ebenezer-details h3{
+
+    color:#6BAF92;
+
+}
+
+.ebenezer-details p{
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+hr{
+
+    margin:30px 0;
+
+}
+.ebenezer-details{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:40px;
+
+}
+
+.memorial-hero{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #F7FAFF,
+        #FFFFFF
+    );
+
+    margin-bottom:50px;
+
+}
+
+.stone-circle{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#EEF4FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:45px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.memorial-hero h1{
+
+    margin-top:30px;
+
+    color:#1E3A5F;
+
+    font-size:38px;
+
+    line-height:1.4;
+
+}
+
+.created-date{
+
+    margin-top:12px;
+
+    color:#8B8B8B;
+
+    font-size:15px;
+
+}
+
+.hero-message{
+
+    margin-top:35px;
+
+    color:#5B6B80;
+
+    font-size:18px;
+
+    font-style:italic;
+
+    line-height:1.8;
+
+}
+/* ==========================
+   GOD'S WORD
+========================== */
+
+.scripture-section{
+
+    margin-bottom:50px;
+
+}
+
+.scripture-card{
+
+    background:#FFFDF7;
+
+    border-radius:25px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.07);
+
+    border:1px solid #F4E7BE;
+
+}
+
+.scripture-title{
+
+    display:inline-block;
+
+    margin-bottom:25px;
+
+    padding:8px 18px;
+
+    border-radius:999px;
+
+    background:#FFE9A8;
+
+    color:#7A5C00;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+.scripture-text{
+
+    font-size:26px;
+
+    line-height:2;
+
+    color:#34495E;
+
+    font-style:italic;
+
+    font-family:Georgia, serif;
+
+    margin-bottom:35px;
+
+}
+
+.scripture-reference{
+
+    color:#1E3A5F;
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+/* ==========================
+   COMMON SECTION
+========================== */
+
+.memorial-section{
+
+    margin-bottom:45px;
+
+}
+
+.section-header{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#1E3A5F;
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================
+   SEASON
+========================== */
+
+.season-card{
+
+    background:#F4FFF8;
+
+    border-left:8px solid #6BAF92;
+
+    padding:28px;
+
+    border-radius:18px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#355C7D;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+
+}
